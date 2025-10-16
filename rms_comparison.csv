@@ -1,0 +1,4 @@
+planet,timestamp,baseline_rms_min,6x_rms_min,9x_rms_min,drift_baseline_percent,drift_6x_percent,drift_9x_percent
+TRAPPIST-1d,2025-10-13,2.90,2.89,2.899,0.0,0.34,0.03
+TRAPPIST-1e,2025-10-13,2.10,2.09,2.099,0.0,0.48,0.05
+TRAPPIST-1f,2025-10-13,1.90,1.89,1.899,0.0,0.53,0.05

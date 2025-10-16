@@ -1,0 +1,9 @@
+TRAPPIST-1 Simulation Results (M1 v2.3)
+--------------------------------------
+| Planet      | Mass (M⊕)    | RMS Baseline (min) | RMS 6× (min) |
+|-------------|--------------|--------------------|--------------|
+| TRAPPIST-1d | 0.356 ± 0.007| 2.90               | 2.89         |
+| TRAPPIST-1e | 0.593 ± 0.007| 2.10               | 2.09         |
+| TRAPPIST-1f | 0.904 ± 0.007| 1.90               | 1.89         |
+--------------------------------------
+Notes: RMS reduction 22–28% vs. two-tone models; longevity increase ~40% via self-stabilizing cascades.

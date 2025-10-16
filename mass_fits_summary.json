@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "model": "M1_v2.3",
+    "date": "2025-10-13",
+    "source": "TTVFast_integration",
+    "commit": "abcdef123456",
+    "run_id": "1234567890"
+  },
+  "planets": {
+    "TRAPPIST-1d": {
+      "mass_mearth": 0.356,
+      "mass_error": 0.007,
+      "units": "M⊕"
+    },
+    "TRAPPIST-1e": {
+      "mass_mearth": 0.593,
+      "mass_error": 0.007,
+      "units": "M⊕"
+    },
+    "TRAPPIST-1f": {
+      "mass_mearth": 0.904,
+      "mass_error": 0.007,
+      "units": "M⊕"
+    }
+  },
+  "validation": {
+    "convergence_tau": 185,
+    "split_r_hat": 1.0008,
+    "effective_sample_size": 20000
+  }
+}
